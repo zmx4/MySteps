@@ -16,7 +16,7 @@ bool sortByMin(const  coin&a,const  coin&b)
 {
     if (a.left != b.left)return max(b.right, a.right*a.left) < max(a.left, b.left*b.right);
 }
-
+    
 int main()
 {
     ios::sync_with_stdio(false);
